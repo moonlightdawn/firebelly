@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food & Beverage Social Media Agency | Firebelly Marketing</title>
+<meta name="description" content="Firebelly is a top-rated food and beverage social media agency. We connect story, awareness, and retail velocity into one system. Rated 4.9/5 on Clutch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!-- Barlow Condensed is used as the closest freely available alternative to Manuka (condensed sans serif) -->
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --flame:  #FF7C1E;
+    --spark:  #0DB8DC;
+    --ash:    #231F20;
+    --ignite: #F02D0C;
+    --ember:  #FFB800;
+    --white:  #FFFFFF;
+    --ash-soft: #2e2a2b;
+    --ash-mid:  #3d3839;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--white);
+    color: var(--ash);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  h1, h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    letter-spacing: -0.01em;
+    line-height: 1.05;
+    text-transform: uppercase;
+  }
+
+  h3, h4 { font-family: 'Poppins', sans-serif; font-weight: 600; }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--ash);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5%;
+    height: 68px;
+  }
+  .nav-logo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.5rem; font-weight: 900;
+    color: var(--flame); letter-spacing: 0.05em;
+    text-decoration: none; text-transform: uppercase;
+  }
+  .nav-logo span { color: var(--white); }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    color: var(--white); text-decoration: none;
+    font-size: 0.82rem; font-weight: 500; letter-spacing: 0.08em;
+    text-transform: uppercase; opacity: 0.85;
+    transition: opacity 0.2s, color 0.2s;
+  }
+  .nav-links a:hover { opacity: 1; color: var(--flame); }
+  .nav-cta {
+    background: var(--flame); color: var(--ash) !important;
+    padding: 0.5rem 1.2rem; border-radius: 2px;
+    font-weight: 600 !important; opacity: 1 !important;
+  }
+  .nav-cta:hover { background: var(--ember) !important; }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--ash);
+    min-height: 92vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 5% 5%;
+    gap: 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; top: 0; right: 0;
+    width: 45%; height: 100%;
+    background: linear-gradient(135deg, var(--flame) 0%, var(--ignite) 100%);
+    clip-path: polygon(12% 0, 100% 0, 100% 100%, 0% 100%);
+    opacity: 0.08;
+  }
+  .hero-eyebrow {
+    font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--spark); margin-bottom: 1rem;
+  }
+  .hero h1 {
+    font-size: clamp(5rem, 9vw, 9rem);
+    font-weight: 900; color: var(--white);
+    line-height: 0.92;
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 span { color: var(--flame); }
+  .hero-sub {
+    font-size: 1.1rem; color: rgba(255,255,255,0.7);
+    max-width: 480px; margin-bottom: 2.5rem;
+    line-height: 1.8;
+  }
+  .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--flame); color: var(--ash);
+    padding: 0.9rem 2rem; font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem; font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    text-decoration: none; border-radius: 2px;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--ember); transform: translateY(-1px); }
+  .btn-secondary {
+    background: transparent; color: var(--white);
+    padding: 0.9rem 2rem; font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem; font-weight: 500;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    text-decoration: none; border-radius: 2px;
+    border: 1px solid rgba(255,255,255,0.3);
+    transition: border-color 0.2s, color 0.2s;
+    display: inline-block;
+  }
+  .btn-secondary:hover { border-color: var(--spark); color: var(--spark); }
+  .hero-visual {
+    display: flex; flex-direction: column; gap: 1rem;
+    position: relative; z-index: 1;
+  }
+  .hero-stat-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-left: 4px solid var(--flame);
+    padding: 1.2rem 1.5rem;
+    border-radius: 2px;
+  }
+  .hero-stat-card.accent { border-left-color: var(--spark); }
+  .hero-stat-card.accent2 { border-left-color: var(--ember); }
+  .hero-stat-card .stat-num {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 2.8rem; font-weight: 900; color: var(--white);
+    line-height: 1;
+  }
+  .hero-stat-card .stat-label {
+    font-size: 0.8rem; color: rgba(255,255,255,0.5);
+    text-transform: uppercase; letter-spacing: 0.1em;
+    margin-top: 0.25rem;
+  }
+
+  /* ── TRUST BAR ── */
+  .trust-bar {
+    background: var(--ember);
+    padding: 1rem 5%;
+    display: flex; align-items: center;
+    justify-content: center; gap: 3rem;
+    flex-wrap: wrap;
+  }
+  .trust-item {
+    display: flex; align-items: center; gap: 0.6rem;
+    font-size: 0.8rem; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 0.1em;
+    color: var(--ash);
+  }
+  .trust-item .dot {
+    width: 6px; height: 6px;
+    background: var(--ash); border-radius: 50%;
+  }
+
+  /* ── SECTION LABEL ── */
+  .section-label {
+    font-size: 0.72rem; font-weight: 600;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--flame); margin-bottom: 0.75rem;
+  }
+  .section-label.light { color: var(--spark); }
+
+  /* ── FRAMEWORK ── */
+  .framework {
+    background: var(--ash-soft);
+    padding: 7rem 5%;
+  }
+  .framework-header { max-width: 680px; margin-bottom: 4rem; }
+  .framework h2 {
+    font-size: clamp(3rem, 5vw, 5rem);
+    font-weight: 900; color: var(--white);
+    margin-bottom: 1rem;
+  }
+  .framework-sub {
+    font-size: 1rem; color: rgba(255,255,255,0.6);
+    max-width: 520px;
+  }
+  .framework-steps {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+  }
+  .step {
+    background: var(--ash-mid);
+    padding: 2.5rem 2rem;
+    position: relative; overflow: hidden;
+    transition: background 0.3s;
+  }
+  .step:hover { background: #454041; }
+  .step-num {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 5rem; font-weight: 900;
+    color: rgba(255,255,255,0.07);
+    position: absolute; top: 1rem; right: 1.5rem;
+    line-height: 1;
+  }
+  .step-tag {
+    font-size: 0.7rem; font-weight: 600;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    margin-bottom: 0.75rem;
+  }
+  .step-tag.flame { color: var(--flame); }
+  .step-tag.spark { color: var(--spark); }
+  .step-tag.ember { color: var(--ember); }
+  .step h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 2.4rem; font-weight: 800;
+    color: var(--white); text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  .step p { font-size: 0.88rem; color: rgba(255,255,255,0.6); line-height: 1.7; }
+  .framework-connector {
+    background: var(--ash);
+    padding: 3rem 5%;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+  .connect-item {
+    padding: 2rem;
+    border-right: 1px solid rgba(255,255,255,0.06);
+  }
+  .connect-item:last-child { border-right: none; }
+  .connect-num {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1rem; font-weight: 700;
+    color: var(--spark); letter-spacing: 0.1em;
+    margin-bottom: 0.5rem;
+  }
+  .connect-item h4 {
+    font-size: 0.95rem; color: var(--white);
+    margin-bottom: 0.5rem;
+  }
+  .connect-item p { font-size: 0.8rem; color: rgba(255,255,255,0.45); }
+  .framework-statement {
+    background: var(--flame);
+    padding: 2.5rem 5%;
+    display: flex; align-items: center;
+    justify-content: space-between; gap: 2rem;
+    flex-wrap: wrap;
+  }
+  .framework-statement p {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    font-weight: 800; text-transform: uppercase;
+    color: var(--ash); line-height: 1.1;
+  }
+  .framework-statement a {
+    background: var(--ash); color: var(--white);
+    padding: 0.85rem 2rem; font-size: 0.8rem;
+    font-weight: 600; letter-spacing: 0.1em;
+    text-transform: uppercase; text-decoration: none;
+    border-radius: 2px; white-space: nowrap;
+    transition: background 0.2s;
+  }
+  .framework-statement a:hover { background: var(--ash-mid); }
+
+  /* ── WHO WE HELP ── */
+  .who {
+    padding: 7rem 5%;
+    background: var(--white);
+  }
+  .who-header { max-width: 600px; margin-bottom: 4rem; }
+  .who h2 {
+    font-size: clamp(2.8rem, 4.5vw, 4.5rem);
+    font-weight: 900; color: var(--ash);
+    margin-bottom: 1rem;
+  }
+  .who-sub { font-size: 1rem; color: #666; }
+  .persona-cards {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 0; border: 2px solid var(--ash);
+  }
+  .persona-card {
+    padding: 2.5rem;
+    border-right: 2px solid var(--ash);
+    position: relative; overflow: hidden;
+    transition: transform 0.2s;
+  }
+  .persona-card:last-child { border-right: none; }
+  .persona-card::before {
+    content: ''; position: absolute;
+    top: 0; left: 0; right: 0; height: 5px;
+  }
+  .persona-card.p1::before { background: var(--spark); }
+  .persona-card.p2::before { background: var(--ember); }
+  .persona-card.p3::before { background: var(--ignite); }
+  .persona-type {
+    font-size: 0.7rem; font-weight: 600;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+  .p1 .persona-type { color: var(--spark); }
+  .p2 .persona-type { color: var(--ember); }
+  .p3 .persona-type { color: var(--ignite); }
+  .persona-card h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.8rem; font-weight: 800;
+    text-transform: uppercase; color: var(--ash);
+    margin-bottom: 1rem; line-height: 1.1;
+  }
+  .persona-card p {
+    font-size: 0.88rem; color: #555; line-height: 1.75;
+    margin-bottom: 1.5rem;
+  }
+  .persona-link {
+    font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    text-decoration: none; display: inline-flex;
+    align-items: center; gap: 0.4rem;
+  }
+  .p1 .persona-link { color: var(--spark); }
+  .p2 .persona-link { color: var(--ember); }
+  .p3 .persona-link { color: var(--ignite); }
+  .persona-link::after { content: '→'; }
+
+  /* ── SERVICES ── */
+  .services {
+    background: #f8f8f8;
+    padding: 7rem 5%;
+  }
+  .services-header { max-width: 600px; margin-bottom: 4rem; }
+  .services h2 {
+    font-size: clamp(2.8rem, 4.5vw, 4.5rem);
+    font-weight: 900; color: var(--ash); margin-bottom: 1rem;
+  }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 2px; background: var(--ash);
+  }
+  .service-item {
+    background: var(--white);
+    padding: 2.5rem;
+    position: relative;
+    transition: background 0.2s;
+  }
+  .service-item:hover { background: #fafafa; }
+  .service-num {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.85rem; font-weight: 700;
+    color: var(--flame); letter-spacing: 0.15em;
+    text-transform: uppercase; margin-bottom: 1rem;
+  }
+  .service-item h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.8rem; font-weight: 800;
+    text-transform: uppercase; color: var(--ash);
+    margin-bottom: 0.75rem;
+  }
+  .service-item p { font-size: 0.88rem; color: #666; line-height: 1.75; margin-bottom: 1.5rem; }
+  .service-price {
+    font-size: 0.75rem; font-weight: 600;
+    color: var(--flame); letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* ── CLIENTS ── */
+  .clients {
+    padding: 4rem 5%;
+    background: var(--white);
+    border-top: 1px solid #eee; border-bottom: 1px solid #eee;
+  }
+  .clients-label {
+    text-align: center; font-size: 0.72rem;
+    font-weight: 600; letter-spacing: 0.2em;
+    text-transform: uppercase; color: #aaa;
+    margin-bottom: 2.5rem;
+  }
+  .clients-grid {
+    display: flex; flex-wrap: wrap;
+    gap: 1.5rem; align-items: center;
+    justify-content: center;
+  }
+  .client-logo {
+    background: #f4f4f4;
+    border-radius: 2px;
+    padding: 0.75rem 1.5rem;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.1em;
+    color: #bbb;
+  }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials {
+    background: var(--ash);
+    padding: 7rem 5%;
+  }
+  .testimonials h2 {
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    font-weight: 900; color: var(--white);
+    margin-bottom: 4rem; text-align: center;
+  }
+  .testi-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 2px; background: rgba(255,255,255,0.08);
+  }
+  .testi-card {
+    background: var(--ash);
+    padding: 2.5rem;
+    position: relative;
+  }
+  .testi-card::before {
+    content: '"';
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 8rem; font-weight: 900;
+    position: absolute; top: -0.5rem; left: 1.5rem;
+    line-height: 1; opacity: 0.08; color: var(--white);
+  }
+  .testi-card.t1::before { color: var(--spark); opacity: 0.3; }
+  .testi-card.t2::before { color: var(--ember); opacity: 0.3; }
+  .testi-card.t3::before { color: var(--ignite); opacity: 0.3; }
+  .testi-persona {
+    font-size: 0.68rem; font-weight: 600;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  .t1 .testi-persona { color: var(--spark); }
+  .t2 .testi-persona { color: var(--ember); }
+  .t3 .testi-persona { color: var(--ignite); }
+  .testi-card blockquote {
+    font-size: 0.92rem; color: rgba(255,255,255,0.8);
+    line-height: 1.8; font-style: italic;
+    margin-bottom: 1.5rem;
+    border: none; padding: 0;
+  }
+  .testi-attr {
+    font-size: 0.78rem; color: rgba(255,255,255,0.4);
+    font-weight: 500;
+  }
+  .testi-attr strong { color: rgba(255,255,255,0.7); font-weight: 600; }
+
+  /* ── CTA SECTION ── */
+  .cta-section {
+    background: var(--flame);
+    padding: 6rem 5%;
+    display: grid; grid-template-columns: 1.2fr 1fr;
+    gap: 4rem; align-items: center;
+  }
+  .cta-section h2 {
+    font-size: clamp(3rem, 5.5vw, 5.5rem);
+    font-weight: 900; color: var(--ash);
+    line-height: 0.95; margin-bottom: 1.5rem;
+  }
+  .cta-section p {
+    font-size: 1rem; color: var(--ash);
+    opacity: 0.75; max-width: 480px; line-height: 1.8;
+  }
+  .cta-form { display: flex; flex-direction: column; gap: 1rem; }
+  .cta-form input, .cta-form select, .cta-form textarea {
+    width: 100%; padding: 0.9rem 1.2rem;
+    font-family: 'Poppins', sans-serif; font-size: 0.88rem;
+    background: rgba(35,31,32,0.12); border: 1px solid rgba(35,31,32,0.2);
+    border-radius: 2px; color: var(--ash);
+    outline: none; transition: border-color 0.2s;
+  }
+  .cta-form input::placeholder { color: rgba(35,31,32,0.5); }
+  .cta-form input:focus { border-color: var(--ash); }
+  .cta-form textarea { resize: vertical; min-height: 80px; }
+  .cta-form .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .btn-dark {
+    background: var(--ash); color: var(--white);
+    padding: 1rem 2rem; font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    border: none; border-radius: 2px; cursor: pointer;
+    transition: background 0.2s; width: 100%;
+  }
+  .btn-dark:hover { background: var(--ash-mid); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--ash);
+    padding: 4rem 5% 2rem;
+    border-top: 3px solid var(--flame);
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem; margin-bottom: 3rem;
+  }
+  .footer-brand .logo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.8rem; font-weight: 900;
+    color: var(--flame); letter-spacing: 0.05em;
+    text-transform: uppercase; margin-bottom: 1rem;
+  }
+  .footer-brand .logo span { color: var(--white); }
+  .footer-brand p {
+    font-size: 0.82rem; color: rgba(255,255,255,0.4);
+    line-height: 1.8; max-width: 260px;
+  }
+  .footer-col h4 {
+    font-size: 0.72rem; font-weight: 600;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: rgba(255,255,255,0.3); margin-bottom: 1.2rem;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 0.6rem; }
+  .footer-col a {
+    font-size: 0.85rem; color: rgba(255,255,255,0.6);
+    text-decoration: none; transition: color 0.2s;
+  }
+  .footer-col a:hover { color: var(--flame); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 1.5rem;
+    display: flex; align-items: center;
+    justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+  }
+  .footer-bottom p { font-size: 0.78rem; color: rgba(255,255,255,0.3); }
+  .clutch-badge {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 0.5rem 1rem; border-radius: 2px;
+    font-size: 0.78rem; color: rgba(255,255,255,0.5);
+    display: flex; align-items: center; gap: 0.5rem;
+  }
+  .clutch-badge .stars { color: var(--ember); letter-spacing: 0.05em; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-logo">Fire<span>belly</span></a>
+  <ul class="nav-links">
+    <li><a href="food-beverage.html">Food &amp; Beverage</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Case Studies</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <p class="hero-eyebrow">We help food &amp; beverage brands</p>
+    <h1>Own<br><span>Your</span><br>Space</h1>
+    <p class="hero-sub">Story. Awareness. Velocity. Three connected stages that turn brand meaning into market momentum.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn-primary">Get in Touch</a>
+      <a href="food-beverage.html" class="btn-secondary">Food &amp; Beverage</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-stat-card">
+      <div class="stat-num">4.9<span style="font-size:2rem">/5</span></div>
+      <div class="stat-label">Rated on Clutch — Top Social Media Agency Globally</div>
+    </div>
+    <div class="hero-stat-card accent">
+      <div class="stat-num">19<span style="font-size:2rem">yrs</span></div>
+      <div class="stat-label">Specializing in Food &amp; Beverage — Since 2007</div>
+    </div>
+    <div class="hero-stat-card accent2">
+      <div class="stat-num">8+</div>
+      <div class="stat-label">Major Industry Awards — Including Gold Communicator</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><div class="dot"></div>Top-Ranked Social Agency</div>
+  <div class="trust-item"><div class="dot"></div>4.9/5 on Clutch</div>
+  <div class="trust-item"><div class="dot"></div>Food &amp; Beverage Specialists</div>
+  <div class="trust-item"><div class="dot"></div>Since 2007</div>
+  <div class="trust-item"><div class="dot"></div>8+ Industry Awards</div>
+  <div class="trust-item"><div class="dot"></div>Indianapolis, IN</div>
+</div>
+
+<!-- FRAMEWORK -->
+<section class="framework">
+  <div class="framework-header">
+    <p class="section-label light">The Growth Framework</p>
+    <h2>How Brands Actually Grow</h2>
+    <p class="framework-sub">Three connected stages turn brand meaning into market momentum. Each stage feeds the next. This is not a list of tactics. It is a system.</p>
+  </div>
+  <div class="framework-steps">
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-tag flame">Stage One</div>
+      <h3>Story</h3>
+      <p>What your brand stands for and why it matters. A clear brand story cuts through noise and makes people pay attention. No story, no recognition.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-tag spark">Stage Two</div>
+      <h3>Awareness</h3>
+      <p>Building familiarity, recognition, and relevance. Once people know you exist, they start seeking you out. Awareness becomes intent to buy.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-tag ember">Stage Three</div>
+      <h3>Velocity</h3>
+      <p>Attention that converts directly to purchase. Consistent demand accelerates how fast products move off shelves and through digital carts.</p>
+    </div>
+  </div>
+  <div class="framework-connector">
+    <div class="connect-item">
+      <div class="connect-num">01 → 02</div>
+      <h4>Story drives awareness</h4>
+      <p>A clear brand story cuts through noise. No story, no recognition.</p>
+    </div>
+    <div class="connect-item">
+      <div class="connect-num">02 → 03</div>
+      <h4>Awareness drives demand</h4>
+      <p>Once people know you exist, they start seeking you out.</p>
+    </div>
+    <div class="connect-item">
+      <div class="connect-num">03 → 04</div>
+      <h4>Demand drives velocity</h4>
+      <p>Consistent demand accelerates how fast products move off shelves.</p>
+    </div>
+    <div class="connect-item">
+      <div class="connect-num">04 → ∞</div>
+      <h4>Velocity unlocks growth</h4>
+      <p>Speed of sale signals retailers to expand distribution.</p>
+    </div>
+  </div>
+  <div class="framework-statement">
+    <p>Social media is the vehicle.<br>Sales velocity is the destination.<br>We don't measure impressions. We measure movement.</p>
+    <a href="retail-velocity.html">See How Velocity Works →</a>
+  </div>
+</section>
+
+<!-- WHO WE HELP -->
+<section class="who">
+  <div class="who-header">
+    <p class="section-label">Who We Help</p>
+    <h2>One Agency.<br>Three Buyer Types.</h2>
+    <p class="who-sub">Founders building from scratch. Marketing teams ready to scale. Executives who need social to connect to revenue. We work with all three.</p>
+  </div>
+  <div class="persona-cards">
+    <div class="persona-card p1">
+      <div class="persona-type">Founder / Owner</div>
+      <h3>You're building the brand.</h3>
+      <p>You don't have time to manage social yourself. Firebelly becomes your marketing team. We handle strategy, content, and distribution so you can focus on your product. Flexible scope, built for emerging brands.</p>
+      <a href="food-beverage.html#founders" class="persona-link">For Founders</a>
+    </div>
+    <div class="persona-card p2">
+      <div class="persona-type">Marketing Director / CMO</div>
+      <h3>You need execution and expertise.</h3>
+      <p>We produce high-quality content, manage your channels, and bring proactive ideas to every monthly review. You stay in control without carrying the workload. Content that performs without constant direction.</p>
+      <a href="food-beverage.html#directors" class="persona-link">For Marketing Directors</a>
+    </div>
+    <div class="persona-card p3">
+      <div class="persona-type">VP / CEO / Senior Executive</div>
+      <h3>You need social to move product.</h3>
+      <p>You need social to drive product off shelves, support retail expansion, and connect to revenue. We measure sell-through, not impressions. Every program is built around one metric: did product move?</p>
+      <a href="retail-velocity.html" class="persona-link">See Retail Velocity</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES PREVIEW -->
+<section class="services">
+  <div class="services-header">
+    <p class="section-label">What We Do</p>
+    <h2>Services Built Around One Goal</h2>
+    <p style="font-size:0.95rem; color:#666; margin-top:0.75rem;">Each service is a stage in a growth program designed to drive sell-through. Not tactics in isolation. A connected system.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-item">
+      <div class="service-num">Stage 01 — Story</div>
+      <h3>Content Creation</h3>
+      <p>Natural light, studio, and UGC-style content that puts your product in real-world moments. Reels, YouTube Shorts, stills — everything you need to build a brand worth following.</p>
+      <div class="service-price">From $3,000 / month</div>
+    </div>
+    <div class="service-item">
+      <div class="service-num">Stage 02 — Awareness</div>
+      <h3>Social Media Management</h3>
+      <p>Monthly content strategy, posting, community management, and performance reporting. We manage execution so you can focus on growth. Every post connected to sell-through.</p>
+      <div class="service-price">$3,000–$10,000 / month</div>
+    </div>
+    <div class="service-item">
+      <div class="service-num">Stage 03 — Velocity</div>
+      <h3>Social Media Advertising</h3>
+      <p>Targeted paid media that drives retail traffic through geotargeting, increases website visits, and boosts direct-to-consumer sales. Full-funnel ads tied to business outcomes.</p>
+      <div class="service-price">From $4,000 + media spend</div>
+    </div>
+    <div class="service-item">
+      <div class="service-num">Add-On</div>
+      <h3>UGC &amp; Influencer Marketing</h3>
+      <p>Creator sourcing, briefs, content delivery, and reporting. Real people using your product builds trust faster than any ad. We find creators who match your brand and manage everything.</p>
+      <div class="service-price">From $3,000 + media spend</div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="clients">
+  <p class="clients-label">Food &amp; Beverage Brands We've Worked With</p>
+  <div class="clients-grid">
+    <div class="client-logo">R-C Ranch</div>
+    <div class="client-logo">Bake Believe</div>
+    <div class="client-logo">Filmland Spirits</div>
+    <div class="client-logo">Thirsty Fox</div>
+    <div class="client-logo">Karma Nuts</div>
+    <div class="client-logo">Jack's Pizza</div>
+    <div class="client-logo">Da Vinci</div>
+    <div class="client-logo">Island Oasis</div>
+    <div class="client-logo">Moody's</div>
+    <div class="client-logo">Four Day Ray</div>
+    <div class="client-logo">Relax Wines</div>
+    <div class="client-logo">Ash &amp; Elm</div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <h2>Client Love</h2>
+  <div class="testi-grid">
+    <div class="testi-card t1">
+      <div class="testi-persona">Founder / Owner</div>
+      <blockquote>"They won't do something out of convenience because Firebelly is invested in your company. They understood our brand before we could fully articulate it ourselves."</blockquote>
+      <div class="testi-attr">— <strong>Founder &amp; CEO</strong>, Whiskey Producer, Filmland Spirits</div>
+    </div>
+    <div class="testi-card t2">
+      <div class="testi-persona">Marketing Director</div>
+      <blockquote>"They create strong, accurate content with little oversight or direction. They're always ahead of the game and bring ideas before we even ask. That is rare in an agency."</blockquote>
+      <div class="testi-attr">— <strong>Brand Manager</strong>, Bake Believe</div>
+    </div>
+    <div class="testi-card t3">
+      <div class="testi-persona">VP / Senior Executive</div>
+      <blockquote>"They've basically become an extension of our company. They had a demonstrable understanding of strategy and connected our social activity directly to business performance."</blockquote>
+      <div class="testi-attr">— <strong>Director of National Sales</strong>, Upland Brewing</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <div>
+    <p class="section-label" style="color:var(--ash); opacity:0.6;">Let's Talk</p>
+    <h2>Ready to Own Your Space?</h2>
+    <p>Schedule a call with our founder Duncan Alney. No pitch deck. Candid feedback on your current approach and a clear path forward.</p>
+  </div>
+  <form class="cta-form">
+    <div class="form-row">
+      <input type="text" placeholder="First Name">
+      <input type="text" placeholder="Last Name">
+    </div>
+    <input type="email" placeholder="Work Email">
+    <input type="text" placeholder="Brand / Company">
+    <select>
+      <option value="" disabled selected>Where is your brand right now?</option>
+      <option>Early-stage, need clearer positioning</option>
+      <option>Active on social but not driving growth</option>
+      <option>Investing in content, want stronger performance</option>
+      <option>Scaling and need a structured approach</option>
+    </select>
+    <select>
+      <option value="" disabled selected>Monthly marketing budget</option>
+      <option>$3,000 – $5,000</option>
+      <option>$5,000 – $10,000</option>
+      <option>$10,000+</option>
+    </select>
+    <button type="submit" class="btn-dark">Get in Touch →</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">Fire<span>belly</span></div>
+      <p>Award-winning food and beverage social media agency based in Indianapolis. Story. Awareness. Velocity. Since 2007.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Content Creation</a></li>
+        <li><a href="#">Social Media Management</a></li>
+        <li><a href="#">Social Media Advertising</a></li>
+        <li><a href="#">UGC &amp; Influencer</a></li>
+        <li><a href="#">Email Marketing</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="food-beverage.html">Food &amp; Beverage</a></li>
+        <li><a href="retail-velocity.html">Retail Velocity</a></li>
+        <li><a href="#">Case Studies</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Podcast</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">Get in Touch</a></li>
+        <li><a href="#">317-557-4460</a></li>
+        <li><a href="#">6151 Central Ave, Indianapolis, IN</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Firebelly Marketing. All Rights Reserved.</p>
+    <div class="clutch-badge">
+      <span class="stars">★★★★★</span>
+      <span>4.9/5 on Clutch</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
